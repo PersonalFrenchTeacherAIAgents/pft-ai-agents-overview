@@ -1,42 +1,69 @@
-# Personal French Teacher AI Agents — Overview
+# Personal French Teacher — AI Agents Overview
 
-Public overview of the Personal French Teacher AI learning ecosystem.
+**Specialised Learning. Professional Excellence.**
 
-## Product scope
+Personal French Teacher AI Agents is a proprietary
+educational technology ecosystem developed by
+Quantum Excellium.
 
-Personal French Teacher AI Agents transforms more than two decades of specialised language and professional training experience into structured AI learning systems.
+## Our approach
 
-### Professional learning
-- Business French
-- Medical French
-- Aviation / Cabin Crew
-- Gastronomy
-- Fashion & French Chic
-- Artistic Practice
+Connecting French language learning with professional
+practice, specialised knowledge and structured learner
+progression.
 
-### Sports AI
-- Football
-- Tennis
-- Golf
-- Grand Racing
+## Featured PFT Signature Agents
 
-### Readiness / Mastery
-Multi-domain learning configurations designed around progression, targeted practice and readiness-oriented workflows.
+| Product | Field |
+|---|---|
+| Sky French AI | Aviation |
+| Business French AI | Business |
+| Artistic French AI | Art |
+| Fashion Chic AI | Fashion and luxury |
+| French Gastronomy AI | Gastronomy |
 
-## Learning model
+Each featured agent provides specialised learning
+scenarios, professional workshops and structured
+progress tracking.
 
-The ecosystem combines structured programmes, specialist terminology, realistic professional scenarios, guided exercises, correction workflows, learner progression and free-question interaction.
+## Learning environments
 
-## Deployment philosophy
-
-The product family follows a **local-first and privacy-oriented approach**. Depending on configuration, products may support local AI, offline-compatible environments and BYOK.
+- Professional French communication
+- Sector-specific language practice
+- Individual learning and self-assessment
+- AI-assisted feedback when enabled
+- Local learning after activation
 
 ## Commercial model
 
-Products are designed around a **perpetual licence for the purchased software version** rather than a mandatory recurring software subscription. Optional third-party AI/API services may carry separate provider costs.
+- Individual perpetual software licence
+- EUR 2,000 including VAT in France, per Signature agent
+- One-time payment
+- Enterprise and institutional licensing upon enquiry
 
-## Links
+Explore our official websites for current product
+availability and additional collections.
 
-- https://personalfrenchteacher.tech
-- https://personalfrenchteacher.tech/collection/
-- https://sports.personalfrenchteacher.tech
+## Strategic partnerships
+
+Quantum Excellium welcomes discussions with educational
+institutions, corporate training organisations,
+technology partners and distribution partners.
+
+## Intellectual property
+
+This repository is intended for public product
+information and commercial presentation.
+
+Proprietary software and implementation documentation
+are reserved for authorised access.
+
+## Official websites
+
+- [Personal French Teacher](https://personalfrenchteacher.com)
+- [Professional AI Agents](https://personalfrenchteacher.tech)
+- [Quantum Excellium](https://quantumexcellium.com)
+
+**Contact:** pft_agents@quantumexcellium.com
+
+Catherine Marango — Founder & Deep Tech Inventor
